@@ -28,5 +28,5 @@ https://www.presseportal.de/rss/dienststelle_121236.rss2
 ### IGMetall Osnabrück
 https://www.igmetall-osnabrueck.de/rss.xml
 
-GetTogether-Events (MeetUp-Alternative)
+### GetTogether-Events (MeetUp-Alternative)
 https://gettogether.community/
