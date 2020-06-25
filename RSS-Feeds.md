@@ -30,3 +30,6 @@ https://www.igmetall-osnabrueck.de/rss.xml
 
 ### GetTogether-Events (MeetUp-Alternative)
 https://gettogether.community/
+
+### Blutspende DRK
+https://www.drk-blutspende.de/blutspendetermine/termine.rss?term=49074+Osnabr%C3%BCck
