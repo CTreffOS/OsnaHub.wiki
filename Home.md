@@ -28,5 +28,5 @@ Wir würden gerne die Zugänge zu den Bots und deren Skripte an eine digitale Ab
 * [OsnaSocial-Mastodon](https://osna.social/web/timelines/public/local)
   - [RSS-Bots](https://github.com/CTreffOS/OsnaHub/wiki/RSS-Feeds)
   - [Ratsbeschlüsse (inoffiziell)](https://osna.social/web/accounts/770)
-  - [Ratsinformation (inoffiziell)](https://osna.social/web/accounts/756)
+  - [Ratsinfo (inoffiziell)](https://osna.social/web/accounts/756)
 * [OsnaHub](https://hub.osna.social/)
