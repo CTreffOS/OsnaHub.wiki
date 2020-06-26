@@ -1,4 +1,4 @@
-# Wie funktioniert Mastodon?
+## Wie funktioniert Mastodon?
 
 Grundsätzlich kann man sich Mastodon ein bisschen vorstellen wie ein freies Twitter: Man kann sich einen Account anlegen, ein Profilbild hochladen und einige Infos zu sich ergänzen. Für Osnabrück geht das auf https://osna.social. Um sich mit anderen zu vernetzen, kann man ihren Accounts folgen und sieht dann die Posts von anderen. 
 
@@ -10,6 +10,13 @@ Alle können sich untereinander folgen. Wie man auch E-Mails zwischen verschiede
 
 Übrigens: Posts auf Mastodon heißen "Toots" oder "Tröts". Jetzt aber genug der Theorie, los geht's!
 
-# Ich möchte mitmachen!
+## Ich möchte mitmachen!
+
+1. Als erstes muss man sich für einen Server entscheiden, zum Beispiel https://osna.social.
+
+2. Anmelden mit Name 
+
+
+## Noch mehr erfahren
 
 
