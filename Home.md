@@ -30,3 +30,4 @@ Wir würden gerne die Zugänge zu den Bots und deren Skripte an eine digitale Ab
   - [Ratsbeschlüsse (inoffiziell)](https://osna.social/web/accounts/770)
   - [Ratsinfo (inoffiziell)](https://osna.social/web/accounts/756)
 * [OsnaHub](https://hub.osna.social/)
+* [Python Script um eigene VOS-Busabfahr Displays zu bauen](https://gist.github.com/elanfer/dc825a4267a04ed746bfada5f12fcce2)
