@@ -25,7 +25,7 @@ Da die Serverinfrastruktur vom Chaostreff finanziert wird, benötigt dieses Proj
 Wir würden gerne die Zugänge zu den Bots und deren Skripte an eine digitale Abteilung bei der Stadt übergeben, damit offizielle Datenkanäle der Stadt wedn. Andernfalls müsste sich der Verein um die Pflege kümmern, was anderes ehrenamtlicher Engagement behindern würde.
 
 ### Ergebnisse
-* [Osna.social Mastodon](https://osna.social)
+* [OsnaSocial-Mastodon](https://osna.social/web/timelines/public/local)
   - [RSS-Bots](https://github.com/CTreffOS/OsnaHub/wiki/RSS-Feeds)
   - [Ratsbeschlüsse (inoffiziell)](https://osna.social/web/accounts/770)
   - [Ratsinformation (inoffiziell)](https://osna.social/web/accounts/756)
